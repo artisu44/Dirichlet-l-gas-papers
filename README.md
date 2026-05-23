@@ -1,5 +1,7 @@
 # Principal Dirichlet L-Gas — Papers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20350825.svg)](https://doi.org/10.5281/zenodo.20350825)
+
 This repository archives two companion papers on the **principal Dirichlet L-gas**:
 the additive/multiplicative entropy decomposition of the Bost–Connes-type
 statistical-mechanical measure $p_n = n^{-\sigma}/L(\sigma, \chi_0; q)$ on
@@ -87,15 +89,24 @@ Neither paper needs the other for reading.
 See `CITATION.cff` for machine-readable citation metadata, or use the Zenodo
 DOI assigned to the release.
 
+Canonical DOIs (Zenodo):
+
+- **Concept DOI** (always resolves to the latest version):
+  [`10.5281/zenodo.20350824`](https://doi.org/10.5281/zenodo.20350824)
+- **Version DOI** for v1.0:
+  [`10.5281/zenodo.20350825`](https://doi.org/10.5281/zenodo.20350825)
+
 If you cite only the main paper:
 
 > Ogawa, R. (2026). *Shannon Entropy of the Principal Dirichlet L-Gas: Chain
-> Rule and Modulus-Refinement Invariance.* [Preprint]. Zenodo. DOI: [TBD]
+> Rule and Modulus-Refinement Invariance.* In *Principal Dirichlet L-Gas —
+> Papers* (v1.0). Zenodo. https://doi.org/10.5281/zenodo.20350825
 
 If you cite only the companion:
 
 > Ogawa, R. (2026). *The Wave-RG Reading of the L-Gas — Reading the Principal
-> Dirichlet L-Gas as Physics.* [Companion note]. Zenodo. DOI: [TBD]
+> Dirichlet L-Gas as Physics.* In *Principal Dirichlet L-Gas — Papers* (v1.0).
+> Zenodo. https://doi.org/10.5281/zenodo.20350825
 
 ---
 
