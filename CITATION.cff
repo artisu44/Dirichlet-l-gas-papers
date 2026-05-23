@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use these papers, please cite them as below."
+type: software
+title: "Principal Dirichlet L-Gas — Papers"
+authors:
+  - family-names: Ogawa
+    given-names: Ryohei
+    email: arutisu44@gmail.com
+date-released: 2026-05-23
+license: CC-BY-4.0
+repository-code: "https://github.com/artisu44/dirichlet-l-gas-papers"
+abstract: >
+  Two companion papers on the principal Dirichlet L-gas. The main paper proves
+  the chain-rule and modulus-refinement-invariance identities for the
+  Bost-Connes-type Shannon entropy of the Dirichlet L-gas, with a closed-form
+  expression for the between-class variance residue at the critical point and
+  a self-reference closure within the L-family. The companion reads the same
+  system through statistical mechanics, wave optics, and Wilsonian RG, and
+  marks where the physics-side correspondence ends.
+keywords:
+  - number theory
+  - Dirichlet L-functions
+  - Bost-Connes system
+  - Shannon entropy
+  - statistical mechanics
+  - Wilsonian renormalization group
+  - class number
+references:
+  - type: article
+    title: "Shannon Entropy of the Principal Dirichlet L-Gas: Chain Rule and Modulus-Refinement Invariance"
+    authors:
+      - family-names: Ogawa
+        given-names: Ryohei
+    year: 2026
+    notes: "Main paper, included as main_paper.pdf"
+  - type: article
+    title: "The Wave-RG Reading of the L-Gas — Reading the Principal Dirichlet L-Gas as Physics"
+    authors:
+      - family-names: Ogawa
+        given-names: Ryohei
+    year: 2026
+    notes: "Companion note (non-mathematical), included as companion_wave_rg.pdf"

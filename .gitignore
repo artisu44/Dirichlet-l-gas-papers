@@ -1,0 +1,16 @@
+# LaTeX build artifacts (in case sources are ever added)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
